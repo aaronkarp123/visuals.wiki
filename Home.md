@@ -6,4 +6,4 @@ To run it, you simply need to copy the repository to your machine, navigate to t
 
 The details of how to control the visuals are in the _VideoCapture.cpp_ file.
 
-If you want to edit the code, the instructions on how to make the executable file can be found here: [ReadMe](https://github.com/aaronkarp123/visuals/blob/master/Code/ReadMe.txt)
+If you want to edit the code, the instructions on how to remake the executable file can be found here: [ReadMe](https://github.com/aaronkarp123/visuals/blob/master/Code/ReadMe.txt)
